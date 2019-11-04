@@ -5,6 +5,10 @@ Goals:
 - get NODEJS programmers familiar with syscalls.
 - break into independent modules
 
+TODO:
+- create nice visuals... FEM MN style
+
+
 Have a non-esNext branch and esnext branch.
 Typescript branch?
 
