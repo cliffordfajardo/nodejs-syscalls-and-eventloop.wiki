@@ -10,3 +10,5 @@ Typescript branch?
 
 Future:
 - maybe port this to another programming language like ruby? Python's API is written similarly to the C api, do don't think we need that there? Haven't checked ruby or java.
+
+FEM class?
