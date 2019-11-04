@@ -8,6 +8,8 @@ Goals:
 TODO:
 - create nice visuals... FEM MN style
 
+Test this curriculum on folks with non-OS backgrounds
+
 
 Have a non-esNext branch and esnext branch.
 Typescript branch?
