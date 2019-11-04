@@ -5,6 +5,8 @@ Goals:
 - get NODEJS programmers familiar with syscalls.
 - break into independent modules
 
+Have a non-esNext branch and esnext branch.
+Typescript branch?
 
 Future:
 - maybe port this to another programming language like ruby? Python's API is written similarly to the C api, do don't think we need that there? Haven't checked ruby or java.
